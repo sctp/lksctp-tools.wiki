@@ -33,8 +33,8 @@ Get it via Git: git clone git://[github.com/sctp/lksctp-tools](https://github.co
 
 It can be downloaded via Sourceforge [here](http://sourceforge.net/projects/lksctp/files/lksctp-tools/), or via Git:
 
-  git clone git://github.com/sctp/lksctp-tools.git [...]
-  git checkout lksctp-tools-1.0.17
+    git clone git://github.com/sctp/lksctp-tools.git [...]  
+    git checkout lksctp-tools-1.0.17
 
 
 Older releases can be found [here](http://sourceforge.net/projects/lksctp/files/), library ABI information [here](http://upstream-tracker.org/versions/lksctp-tools.html). [Linux kernel](http://kernel.org/) support for SCTP is distributed together with the Linux kernel source code.
